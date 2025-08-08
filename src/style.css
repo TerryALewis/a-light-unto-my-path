@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-golden-600 hover:bg-golden-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply bg-amber-200 hover:bg-amber-300 text-amber-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white/80 backdrop-blur-sm rounded-xl shadow-lg border border-golden-200/50;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 border border-golden-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-golden-500 focus:border-transparent bg-white/90;
+  }
+
+  .select-field {
+    @apply w-full px-3 py-2 border border-golden-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-golden-500 focus:border-transparent bg-white/90 cursor-pointer;
+  }
+
+  /* Style verse numbers to match title color */
+  .scripture-verse-number {
+    @apply text-golden-800 font-semibold mr-2;
+  }
+}
